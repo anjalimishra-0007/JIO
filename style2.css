@@ -1,0 +1,38 @@
+.container{
+    display: grid;
+    grid-template-columns: auto auto auto;
+    background-color: brown;
+    padding: 20px;
+    column-gap: 20px;
+    row-gap: 20px;
+}
+.container div{
+    border: 2px solid black;
+}
+.a1{
+    grid-row: 1/ span 3;
+    background-color: aqua;
+}
+.a2{
+    background-color: blueviolet;
+    grid-row: 1/span 6;
+}
+.a3{
+    background-color: bisque;
+    grid-row: 1/span 3;
+}
+.a5{
+    background-color: rgb(19, 97, 97);
+    grid-row: ;
+}
+.a7{
+    background-color: yellow;
+    grid-row: 2/span 8;
+}
+.a4{
+   /* grid-row: 1/span 3; */
+}
+.a6{
+    background-color: blue;
+    /* grid-column: 2/span 3; */
+}

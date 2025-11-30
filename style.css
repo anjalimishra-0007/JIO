@@ -1,0 +1,501 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+nav{
+    display: flex;
+    /* margin-left: 20px; */
+border: solid white;
+background-color: white;
+}
+.last{
+/* margin-left: 10px; */
+
+ 
+
+}
+.a1{
+    border: solid white;
+    background-color: white;
+    font-size: 20px;
+    margin: 10px;
+   /* text-decoration: underline blue; */
+}
+.haha{
+    margin-left: 40vw;
+    margin-top: 65px;
+}
+.first{
+    width: 300vw;
+    display: flex;
+    background-size: contain;
+    gap: 30px;
+    animation: scroll 7s linear infinite;
+}
+@keyframes scroll{
+    0%{
+        transform: translate(0%);
+
+    }
+    100%{
+        transform: translate(-50%);
+    }
+}
+.one{
+    background-image: url(jio-gemini-homepagebanner-desktop.webp);
+    height: 500px;
+    width: 1200px;
+    border-radius: 20px;
+}
+
+
+.two{
+    background-image: url(desk-484.webp);
+    height: 500px;
+    width: 1100px;
+    border-radius: 20px;
+    
+
+}
+.three{
+    background-image: url(jiohomepage-desk-13102025.webp);
+    height: 500px;
+    width: 1200px;
+    background-size: cover;
+    border-radius: 20px;
+    color: white;
+}
+.a{
+    background-color: blue;
+    color: white;
+    font-weight: bold;
+padding: 10px;
+border-radius: 20px;
+margin-top: 30px;
+}
+
+.b{
+    background-color: blue;
+    color: white;
+    font-weight: bold;
+padding: 10px;
+border-radius: 20px;
+margin-top: 30px;
+}
+.c{
+    background-color: blue;
+    color: white;
+    font-weight: bold;
+padding: 10px;
+border-radius: 20px;
+margin-top: 30px;
+}
+.me{
+    margin: 80px;
+}
+.four{
+    font-weight: bold;
+    font-size: 20px;
+    margin-left: 40vw;
+    padding: 20px;
+}
+.my{
+    margin-left: 45vw;
+    /* gap: -5rem; */
+}
+.d{
+    background-color: blue;
+    color: white;
+    font-weight: bold;
+padding: 10px;
+border-radius: 20px;
+margin-top: 30px;
+width: 10rem;
+
+}
+.e{
+    background-color:white;
+    color: blue;
+    font-weight: bold;
+padding: 10px;
+border-radius: 20px;
+margin-top: 30px;
+}
+.my2{
+     margin-left: 40vw;
+     padding: 10px;
+}
+.f{
+     background-color:white;
+padding: 10px;
+border-radius: 10px;
+width: 20rem;
+
+}
+.f2{
+    background-color:blue;
+    color:white;
+    font-weight: bold;
+padding: 10px;
+border-radius: 20px;
+margin-top: 20px;
+}
+.he{
+   display: flex;
+   margin-left: 15vw;
+   margin-right:15vw ;
+   padding-top: 40px;
+   /* justify-content:space-between ; */
+   justify-content: space-around;
+
+}
+.i1{
+   height: 40px;
+   border: solid rgba(208, 180, 180, 0.474);
+   border-radius: 50%;
+   background-color:rgb(197, 231, 244);
+
+}
+.he p:hover{
+    background-color: rgb(197, 231, 244);
+    box-shadow: 0px 0px 10px ;
+    border-radius: 10px;
+}
+.i2{
+    height: 40px;
+    border: solid rgba(208, 180, 180, 0.474);
+   border-radius: 50%;
+   background-color:rgb(197, 231, 244);
+}
+.she{
+    margin-left: 35vw;
+    padding-top: 80px;
+    font-weight: bold;
+    font-size: 20px;
+}
+.she2{
+    display: flex;
+}
+.she3{
+    margin-left: 30vw;
+    font-weight: bold;
+    font-size: 20px;
+ }
+.i3{
+    height: 100vh;
+    width: 45vw;
+    margin: 20px;
+    border: solid black;
+    border-radius: 20px;
+}
+
+.it{
+    background-image: url(l_cloud.webp);
+    height: 65vh;
+    width: 90vw;
+    margin-left: 5vw;
+    border-radius: 40px;
+    padding-top: 40px;
+    background-size: contain;
+    margin-top: 20px;
+
+}
+.it2{
+    color: white;
+    margin-left: 70px;
+    padding-top: 30px;
+}
+
+.it3{
+    padding: 15px;
+    border-radius: 20px;
+    background-color: rgb(31, 110, 194);
+    color: white;
+}
+
+.but2{
+    background-image: url(m_saavn.webp);
+    background-size: cover;
+    height: 80vh;
+    width: 50vw;
+    border-radius: 20px;
+    margin-left: 40px;
+    color: white;
+}
+.but3{
+    background-image: url(m_mart.webp);
+    background-size: cover;
+    height: 80vh;
+    width: 50vw;
+    margin-left: 40px;
+    border-radius: 20px;
+    color: white;
+
+}
+.but{
+    display: flex;
+    padding-top: 20px;
+    margin-top: 40px;
+}
+.yes{
+    margin: 60px;
+}
+.i5{
+    padding: 15px;
+    background-color: rgb(50, 203, 203);
+    border-radius: 20px;
+    font-weight: bold;
+}
+.i6{
+    padding: 15px;
+    background-color: transparent;
+    border-radius: 20px;
+    color: white;
+    border: solid white;
+    font-weight: bold;
+}
+.yes2{
+    margin: 60px;
+}
+.i7{
+    padding: 15px;
+    background-color: red;
+    border-radius: 20px;
+    font-weight: bold;
+}
+.i8{
+    padding: 15px;
+    border-radius: 20px;
+    background-color: transparent;
+    border: solid white;
+    color: white;
+    font-weight: bold;
+}
+.yes3{
+    background-image: url(l_finance.webp);
+    height: 80vh;
+    width: 90vw;
+    background-size: cover;
+    margin-left: 70px;
+    /* padding-top: 10px; */
+    border-radius: 20px;
+}
+.they{
+    padding: 20px;
+}
+.the{
+    color: white;
+    margin: 10vw;
+    padding-top: 90px;
+  
+}
+.i9{
+    padding: 15px;
+     font-weight: bold;
+      border-radius: 20px;
+      background-color: orange;
+      color: black;
+      border: solid orange;
+      width: 8rem;
+}
+.b1{
+    padding: 15px;
+     font-weight: bold;
+      width: 8rem;
+       border-radius: 20px;
+       background-color: transparent;
+       color: white;
+       border: solid white;
+}
+.the2{
+    margin-left: 40vw;
+    padding: 50px;
+    font-size: 30px;
+}
+.the22{
+    margin-left: 20vw;
+    font-size: 20px;
+    font-weight: bold;
+}
+.the44{
+    margin-left: 10vw;
+    padding: 20px;
+}
+.b2{
+    margin-left: 15vw;
+    padding: 15px;
+    border-radius: 20px;
+    background-color: blue;
+    color: white;
+    font-weight: bold;
+}
+.d1{
+    border: solid rgb(200, 212, 214);
+    border-radius: 20px;
+   padding: 20px;
+   /* justify-content: space-between; */
+     box-shadow: 0px 0px 10px;
+}
+.d2{
+    border: solid rgb(200, 212, 214);
+    border-radius: 20px;
+    padding: 20px;
+      box-shadow: 0px 0px 10px;
+}
+.d3{
+    border: solid rgb(200, 212, 214);
+    border-radius: 20px;
+     padding: 20px;
+       box-shadow: 0px 0px 10px;
+}
+.d4{
+    border: solid rgb(200, 212, 214) ;
+    border-radius: 20px;
+     padding: 20px;
+       box-shadow: 0px 0px 10px;
+}
+.c1{
+    display: flex;
+    margin: 30px;
+    margin-left: 10vw;
+    justify-content: space-between;
+}
+.hum{
+    background-image: url(L_1184x520-17.webp);
+    height: 600px;
+    width: 80vw;
+    margin-left: 10vw;
+    background-size: cover;
+    border-radius: 25px;
+}
+.the4{
+    color: white;
+    font-size: 20px;
+    padding-top: 30vh;
+    margin-left: 10vw;
+}
+
+.b3{
+    padding: 20px;
+    border-radius: 20px;
+    background-color: blue;
+    color:white;
+}
+.tum{
+    justify-items: center;
+    padding-top: 15vh;
+    font-size: 20px;
+}
+.z{
+    text-decoration: none;
+}
+.z1{
+    background-image: url(thumbnail-mobile.webp);
+    height: 25vh;
+    width: 60vw;
+    background-size: cover;
+    border: solid white;
+    border-radius: 20px;
+    margin: 20px;
+    box-shadow: 0px 0px 10px black;
+}
+.z2{
+    background-image: url(t1humbnailmobile.webp);
+    height: 25vh;
+    width: 60vw;
+    background-size: cover;
+    border: solid white;
+    border-radius: 20px;
+    margin: 20px;
+     box-shadow: 0px 0px 10px black;
+}
+.z3{
+    background-image: url(thumbnail2image.webp);
+    height: 25vh;
+    width: 60vw;
+    background-size: cover;
+    border: solid white;
+    border-radius: 20px;
+    margin: 20px;
+     box-shadow: 0px 0px 10px black;
+}
+.z4{
+    background-image: url(nov-story-thumb.webp);
+    height: 25vh;
+    width: 60vw;
+    background-size: cover;
+    border: solid white;
+    border-radius: 20px;
+    margin: 20px;
+     box-shadow: 0px 0px 10px black;
+}
+.pandit{
+    display: flex;
+    padding-top: 20px;
+    /* margin-left: 30px; */
+}
+.no{
+    font-size: 20px;
+    display: flex;
+    justify-content: space-around;
+}
+.s1{
+    padding: 5px;
+    background-color: rgb(14, 85, 115);
+    color: white;
+    border-radius: 10px;
+}
+.l1{
+    text-decoration: none;
+}
+.y1{
+   background-color: rgb(26, 84, 230);
+   height: 40vh;
+   width: 100vw;
+   margin-top: 60px;
+   color: white;
+   justify-items: center;
+padding-top: 90px;
+font-size: 30px;
+}
+.y2{
+    justify-items: center;
+    padding: 20px;
+}
+.y3{
+    padding: 10px;
+    border-radius: 20px;
+    border: solid white;
+    background-color: rgb(26, 84, 230);
+    color: white;
+}
+
+.anjali{
+    display: flex;
+    justify-content: center;
+    font-size: 20px;
+    margin-top: 40px;
+    justify-content: space-around;
+}
+.v6{
+    margin-top: 70px;
+    margin-left: -21vw;
+
+}
+.g1{
+    background-image: url(G-Play.svg);
+    height: 40px;
+    width: 150px;
+border-radius: 10px;
+}
+.g2{
+    background-image: url(AppStore.svg);
+    height: 40px;
+    width: 150px;
+    border-radius: 10px;
+}
+.yummy{
+    display: flex;
+}
+
+
